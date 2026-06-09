@@ -21,3 +21,4 @@ python estimator.py
 ```
 
 ## What I Learned
+Implemented Tsiolkovsky Rocket Equation in Python to be able to calculate the estimated delta-v and burn time for the Falcon 9, Falcon Heavy, and Aturn V. There is also an option to calculate your own rocket's delta-v and burn time, if exhaust velocity, initial mass, and final mass is input. Part of a larger series of aerospace software projects to refamiliarize myself with aerospace concepts.
